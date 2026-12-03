@@ -13,6 +13,15 @@ turn that carries its `tool_result`, or start the history on an assistant turn. 
 - Same-role neighbours created by the marker are merged, so roles keep alternating.
 - Pluggable token counter (defaults to ~4 chars/token; pass a real tokenizer or the API's `count_tokens` result).
 
+## Install
+
+```bash
+npm i github:forjoa/convo-trim
+```
+
+Ships TypeScript sources (`exports` points at `src/index.ts`), which Vite, Next.js, Expo/Metro, tsx and Bun compile
+directly. Try it in the [playground](https://llm-toolkit-playground.vercel.app).
+
 ```ts
 import { trim } from "convo-trim";
 
