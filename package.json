@@ -1,0 +1,17 @@
+{
+  "name": "convo-trim",
+  "version": "0.1.0",
+  "description": "Trim LLM chat histories to a token budget without breaking tool_use/tool_result pairs",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
