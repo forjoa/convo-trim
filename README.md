@@ -19,8 +19,8 @@ turn that carries its `tool_result`, or start the history on an assistant turn. 
 npm i github:forjoa/convo-trim
 ```
 
-Ships TypeScript sources (`exports` points at `src/index.ts`), which Vite, Next.js, Expo/Metro, tsx and Bun compile
-directly. Try it in the [playground](https://llm-toolkit-playground.vercel.app).
+Ships compiled ESM with type declarations (`dist/`), so it works in plain Node 18+ as well as Vite, Next.js,
+Expo/Metro and Bun. No install scripts run. Try it in the [playground](https://llm-toolkit-playground.vercel.app).
 
 ```ts
 import { trim } from "convo-trim";
